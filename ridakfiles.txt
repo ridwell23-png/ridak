@@ -1,0 +1,8 @@
+<html>
+    <head>
+        <title>RIDAK WEB</title>
+    </head>
+    <body>
+        welcome to my web
+    </body>
+</html>
